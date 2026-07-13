@@ -2,6 +2,10 @@
 
 Patternly is a creative web app that lets users browse, customize and download original digital patterns for free personal use.
 
+## Live Demo
+
+[Open Patternly](https://patternly.streamlit.app/)
+
 ## Features
 
 - Clickable image gallery
