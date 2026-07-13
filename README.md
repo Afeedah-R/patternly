@@ -4,7 +4,7 @@ Patternly is a creative web app that lets users browse, customize and download o
 
 ## Live Demo
 
-[Open Patternly](https://patternly.streamlit.app/)
+[Visit Patternly](https://patternly.streamlit.app/)
 
 ## Features
 
